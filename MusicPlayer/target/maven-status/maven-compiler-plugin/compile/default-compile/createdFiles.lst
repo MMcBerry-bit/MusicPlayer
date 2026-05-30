@@ -1,0 +1,5 @@
+com\mycompany\musicplayer\MusicPlayer.class
+com\mycompany\musicplayer\StreamPlayer.class
+com\mycompany\musicplayer\Track.class
+com\mycompany\musicplayer\PlayerUI.class
+com\mycompany\musicplayer\SoundCloudClient.class
